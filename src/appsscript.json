@@ -3,11 +3,6 @@
   "dependencies": {
     "enabledAdvancedServices": [
       {
-        "userSymbol": "Tasks",
-        "serviceId": "tasks",
-        "version": "v1"
-      },
-      {
         "userSymbol": "Calendar",
         "serviceId": "calendar",
         "version": "v3"
@@ -15,9 +10,5 @@
     ]
   },
   "exceptionLogging": "STACKDRIVER",
-  "runtimeVersion": "V8",
-  "webapp": {
-    "executeAs": "USER_DEPLOYING",
-    "access": "MYSELF"
-  }
+  "runtimeVersion": "V8"
 }
