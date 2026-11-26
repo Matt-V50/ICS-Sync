@@ -1,0 +1,9 @@
+{
+  "name": "matt-gas-ics-sync",
+  "private": true,
+  "description": "Sync ICS feeds into Google Calendar with Google Apps Script",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "push": "npm test && clasp push"
+  }
+}
